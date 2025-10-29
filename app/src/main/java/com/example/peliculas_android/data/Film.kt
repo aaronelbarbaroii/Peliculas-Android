@@ -6,6 +6,10 @@ data class FilmListResponse (
     @SerializedName("Search") val result: List<Film>
 )
 
+data class FilmResponse (
+    @SerializedName("Search") val result: Film
+)
+
 
 data class Film(
     @SerializedName("imdbID") val id: String,

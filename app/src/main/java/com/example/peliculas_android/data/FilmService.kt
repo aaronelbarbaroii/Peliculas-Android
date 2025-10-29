@@ -10,10 +10,10 @@ import retrofit2.http.Query
 
 interface FilmService {
     @GET("?apikey=ffbd5ec5")
-    suspend fun getAllPicturesByName(@Query("s") s: String): FilmListResponse
+    suspend fun getAllFilmByName(@Query("s") s: String): FilmListResponse
 
     @GET("?apikey=ffbd5ec5")
-    suspend fun getPictureById(@Query("i") i: String): Film
+    suspend fun getFilmById(@Query("i") i: String): Film
 
 
     companion object {

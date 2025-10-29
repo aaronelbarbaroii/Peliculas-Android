@@ -69,8 +69,7 @@ class MainActivity : AppCompatActivity() {
             try {
                 val service = FilmService.getInstace()
 
-                filmList = service.getAllPicturesByName(nameText).result
-                Log.i("FILM", "$filmList")
+                filmList = service.getAllFilmByName(nameText).result
 
                 CoroutineScope(Dispatchers.Main).launch {
                     adapter.updateItems(filmList)
